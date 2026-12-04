@@ -63,6 +63,7 @@
   details ul { margin: .6rem 0 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: .35rem; }
   a { color: inherit; }
   footer { color: var(--muted); font-size: .8rem; }
+  .notice { margin: 0; padding: .7rem .9rem; border: 1px solid var(--line); border-left: 4px solid var(--women); border-radius: var(--radius); background: var(--panel); font-size: .9rem; }
 </style>
 </head>
 <body>
@@ -71,6 +72,8 @@
     <h1>Ženy a muži v pražských zastupitelstvech po volbách 2026</h1>
     <p class="lead" id="lead"></p>
   </header>
+
+  <p class="notice" role="note"><b>Upozornění:</b> Pohlaví zastupitelů volební data ČSÚ neobsahují. Bylo určeno automaticky podle křestního jména a sporné případy byly zkontrolovány ručně, přesto mohou počty žen a mužů obsahovat chyby.</p>
 
   <div class="controls">
     <div class="seg" role="group" aria-label="Zastupitelstva">
